@@ -126,8 +126,6 @@ The implementation contains:
 - A feature-refinement block.
 - A final classification head.
 
-The feature groups are assigned using column-name patterns. These rules are generic defaults and should be checked against the exact feature-group definitions used in the research methodology.
-
 ## 9. Output files
 
 The script creates one output subdirectory for each dataset.
