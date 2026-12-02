@@ -48,20 +48,13 @@ The default target column is:
 ```text
 malicious_activity_flag
 ```
-
-The target must contain exactly two classes. The script automatically excludes columns named `node_id`, `blockchain_tx_id`, and `ipfs_data_hash` from the numeric predictor set. Review all remaining columns before training to ensure that identifiers, post-event fields, or target-derived variables do not cause data leakage.
-
 ### 4.2 WSN-DS dataset
-
-The WSN-DS target column must be supplied if it is not automatically detected. Common candidate names checked by the script include:
 
 - `class`
 - `attack_type`
 - `label`
 - `category`
 - `target`
-
-The target should contain the five intended categories: Normal, Blackhole, Grayhole, Flooding, and Scheduling. Check the actual CSV schema and class labels before running the script.
 
 ## 5. Run the pipeline
 
